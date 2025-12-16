@@ -1,0 +1,33 @@
+{
+  "pluginList": [
+    "SkepticMystic/breadcrumbs",
+    "RyotaUshio/obsidian-quick-preview",
+    "zhaoshenzhai/obsidian-mathlinks"
+  ],
+  "pluginSubListFrozenVersion": [
+    {
+      "repo": "SkepticMystic/breadcrumbs",
+      "version": "latest"
+    },
+    {
+      "repo": "RyotaUshio/obsidian-quick-preview",
+      "version": "latest"
+    },
+    {
+      "repo": "zhaoshenzhai/obsidian-mathlinks",
+      "version": "latest"
+    }
+  ],
+  "themesList": [],
+  "updateAtStartup": true,
+  "updateThemesAtStartup": true,
+  "enableAfterInstall": true,
+  "loggingEnabled": false,
+  "loggingPath": "BRAT-log",
+  "loggingVerboseEnabled": false,
+  "debuggingMode": false,
+  "notificationsEnabled": true,
+  "personalAccessToken": "",
+  "selectLatestPluginVersionByDefault": false,
+  "allowIncompatiblePlugins": false
+}
